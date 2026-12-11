@@ -1,0 +1,6 @@
+{
+  "name": "YojanaMitra",
+  "description": "AI-powered Indian Government Scheme Discovery and Eligibility Assistant supporting English, Hindi, and Bengali with official source verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
